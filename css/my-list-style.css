@@ -1,0 +1,145 @@
+.header {
+  height: 500px;
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+    url("../images/header.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 500px;
+  position: relative;
+}
+
+.header h1 {
+  font-family: 'Roboto Slab', serif;
+  font-size: 36px;
+  font-weight: 400;
+  color: white;
+  max-width:780px;
+}
+.profile-article{
+    width: 100%;
+    height: 100%;
+    display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+.profile {
+  display: flex;
+  align-items: center;
+  padding-top: 50px;
+  justify-content: center;
+}
+
+.profile-pic {
+  width: 100px;
+  border-radius: 100%;
+  border: 1px solid white;
+  position: absolute;
+  top: 450px;
+}
+
+.profile-text {
+  font-family: 'Source Sans Pro', sans-serif;
+  color: rgb(51, 51, 51);
+  line-height: 24px;
+  font-size: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+.p-listicle-container{
+ width: 100%;
+ height: 100%;
+ display: flex;
+  justify-content: center;
+
+}
+.author {
+  font-weight: bold;
+  margin: 0;
+}
+
+.date {
+  font-style: italic;
+  margin: 0;
+}
+
+.divider {
+  margin-top: 10px;
+  height: 2px;
+  background-color: #e6e6e6;
+  width: 300px;
+}
+
+.listicle-container {
+ max-width: 66.67%;
+  display: flex;
+  flex-direction: column;
+  gap: 120px;
+}
+
+.item {
+    display: flex;
+}
+
+.item-number-container {
+    flex: 0 0 60px;
+}
+
+.item-number {
+    font-family: 'Roboto Slab', serif;
+    font-size: 36px;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.25);
+}
+
+.item-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.item-content h2 {
+    font-family: 'Roboto Slab', serif;
+    font-size: 36px;
+    font-weight: bold;
+    color: rgb(51, 51, 51);
+    margin: 0 0 10px 0;
+}
+
+.item-content a {
+    font-family: 'Source Sans Pro', sans-serif;
+    font-size: 18px;
+    color: #42b4d6;
+    text-decoration: none;
+    display: block;
+}
+
+.item-content a:hover {
+    text-decoration: underline;
+}
+
+.item-content p {
+    font-family: 'Source Sans Pro', sans-serif;
+    font-size: 18px;
+    line-height: 32px;
+    color: rgb(51, 51, 51);
+}
+
+.item-image {
+   width:100% ;
+   height:auto ;
+}
+
+.item-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
